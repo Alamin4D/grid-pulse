@@ -226,7 +226,6 @@ export const TopBar: React.FC<TopBarProps> = ({
             {theme === "dark" ? <Sun size={14} className="text-amber-400" /> : <Moon size={14} />}
           </button>
           
-
           {/* Reviewer Tools Dropdown */}
         </div>
       </div>
