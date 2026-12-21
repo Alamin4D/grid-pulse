@@ -1,0 +1,287 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: var(--gp-canvas);
+  --color-surface: var(--gp-surface);
+  --color-surface-elevated: var(--gp-surface-elevated);
+  --color-surface-sunk: var(--gp-surface-sunk);
+  --color-border-hair: var(--gp-border-hair);
+  --color-border-strong: var(--gp-border-strong);
+
+  --color-ink-primary: var(--gp-ink-primary);
+  --color-ink-secondary: var(--gp-ink-secondary);
+  --color-ink-muted: var(--gp-ink-muted);
+
+  --color-grid-blue: var(--gp-accent);
+  --color-grid-blue-deep: var(--gp-accent-deep);
+  --color-grid-blue-soft: var(--gp-accent-soft);
+  --color-grid-cyan: var(--gp-accent-cyan);
+
+  --color-status-ok: var(--gp-ok);
+  --color-status-ok-fill: var(--gp-ok-fill);
+  --color-status-ok-bg: var(--gp-ok-bg);
+
+  --color-status-warn: var(--gp-warn);
+  --color-status-warn-fill: var(--gp-warn-fill);
+  --color-status-warn-bg: var(--gp-warn-bg);
+
+  --color-status-crit: var(--gp-crit);
+  --color-status-crit-fill: var(--gp-crit-fill);
+  --color-status-crit-bg: var(--gp-crit-bg);
+
+  --color-slate-prev: var(--gp-slate-prev);
+}
+
+:root {
+  color-scheme: light;
+  --gp-canvas: #f4f6fa;
+  --gp-surface: #ffffff;
+  --gp-surface-elevated: rgba(255, 255, 255, 0.86);
+  --gp-surface-sunk: #eef2f7;
+  --gp-border-hair: rgba(15, 23, 42, 0.08);
+  --gp-border-strong: rgba(15, 23, 42, 0.16);
+
+  --gp-ink-primary: #0f172a;
+  --gp-ink-secondary: #475569;
+  --gp-ink-muted: #64748b;
+
+  --gp-accent: #2563eb;
+  --gp-accent-deep: #1d4ed8;
+  --gp-accent-soft: #eff6ff;
+  --gp-accent-cyan: #0891b2;
+
+  --gp-ok: #047857;
+  --gp-ok-fill: #10b981;
+  --gp-ok-bg: #ecfdf5;
+
+  --gp-warn: #b45309;
+  --gp-warn-fill: #f59e0b;
+  --gp-warn-bg: #fffbeb;
+
+  --gp-crit: #be123c;
+  --gp-crit-fill: #e11d48;
+  --gp-crit-bg: #fff1f2;
+
+  --gp-slate-prev: #94a3b8;
+  --gp-shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -16px rgba(15, 23, 42, 0.10);
+  --gp-shadow-hover: 0 2px 6px rgba(15, 23, 42, 0.05), 0 14px 32px -18px rgba(37, 99, 235, 0.14);
+  --gp-topbar-bg: rgba(244, 246, 250, 0.78);
+  --gp-table-head: #f8fafc;
+  --gp-sub-band: #f8fafc;
+  --gp-map-bg: #f8fafd;
+  --gp-map-dot: #cbd5e1;
+  --gp-map-road: #dbe4f0;
+  --gp-map-lake: #dbeafe;
+  --gp-map-lake-stroke: #bfdbfe;
+  --gp-map-halo: #ffffff;
+  --gp-grid-line: #e2e8f0;
+  --gp-skel-a: #e8edf4;
+  --gp-skel-b: #f2f5f9;
+  --gp-thumb: #cbd5e1;
+  --gp-thumb-hover: #94a3b8;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --gp-canvas: #070b14;
+  --gp-surface: #0e1422;
+  --gp-surface-elevated: rgba(14, 20, 34, 0.84);
+  --gp-surface-sunk: #151d30;
+  --gp-border-hair: rgba(148, 163, 184, 0.13);
+  --gp-border-strong: rgba(148, 163, 184, 0.24);
+
+  --gp-ink-primary: #f1f5f9;
+  --gp-ink-secondary: #94a3b8;
+  --gp-ink-muted: #64748b;
+
+  --gp-accent: #3b82f6;
+  --gp-accent-deep: #60a5fa;
+  --gp-accent-soft: rgba(59, 130, 246, 0.14);
+  --gp-accent-cyan: #22d3ee;
+
+  --gp-ok: #34d399;
+  --gp-ok-fill: #10b981;
+  --gp-ok-bg: rgba(16, 185, 129, 0.14);
+
+  --gp-warn: #fbbf24;
+  --gp-warn-fill: #f59e0b;
+  --gp-warn-bg: rgba(245, 158, 11, 0.14);
+
+  --gp-crit: #fb7185;
+  --gp-crit-fill: #f43f5e;
+  --gp-crit-bg: rgba(244, 63, 94, 0.14);
+
+  --gp-slate-prev: #64748b;
+  --gp-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 12px 30px -18px rgba(0, 0, 0, 0.7);
+  --gp-shadow-hover: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 18px 36px -18px rgba(59, 130, 246, 0.25);
+  --gp-topbar-bg: rgba(7, 11, 20, 0.76);
+  --gp-table-head: #111827;
+  --gp-sub-band: #0b101c;
+  --gp-map-bg: #0b1120;
+  --gp-map-dot: #1e293b;
+  --gp-map-road: #1f2b40;
+  --gp-map-lake: rgba(14, 165, 233, 0.14);
+  --gp-map-lake-stroke: rgba(56, 189, 248, 0.28);
+  --gp-map-halo: #0b1120;
+  --gp-grid-line: rgba(148, 163, 184, 0.12);
+  --gp-skel-a: #161f33;
+  --gp-skel-b: #1e2a45;
+  --gp-thumb: #26334d;
+  --gp-thumb-hover: #3b4f73;
+}
+
+@layer base {
+  html {
+    background-color: var(--gp-canvas);
+    color: var(--gp-ink-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    transition: background-color 0.25s ease, color 0.2s ease;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--gp-canvas);
+    background-image:
+      radial-gradient(ellipse 65% 42% at 10% -8%, rgba(37, 99, 235, 0.08), transparent 65%),
+      radial-gradient(ellipse 52% 38% at 92% 4%, rgba(6, 182, 212, 0.07), transparent 62%);
+    background-attachment: fixed;
+    color: var(--gp-ink-primary);
+    overflow-x: clip;
+  }
+
+  [data-theme="dark"] body {
+    background-image:
+      radial-gradient(ellipse 65% 45% at 14% -6%, rgba(59, 130, 246, 0.16), transparent 65%),
+      radial-gradient(ellipse 50% 38% at 88% 2%, rgba(34, 211, 238, 0.09), transparent 60%);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.hairline-card {
+  background-color: var(--gp-surface);
+  border: 1px solid var(--gp-border-hair);
+  box-shadow: var(--gp-shadow-card);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.25s ease;
+}
+
+.hairline-card-interactive:hover {
+  border-color: var(--gp-border-strong);
+  box-shadow: var(--gp-shadow-hover);
+}
+
+.glass-topbar {
+  background-color: var(--gp-topbar-bg);
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  border-bottom: 1px solid var(--gp-border-hair);
+}
+
+.sub-band {
+  background-color: var(--gp-sub-band);
+}
+
+.table-head-surface {
+  background-color: var(--gp-table-head);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--gp-border-hair);
+}
+
+.hairline-t {
+  border-top: 1px solid var(--gp-border-hair);
+}
+
+.hairline-r {
+  border-right: 1px solid var(--gp-border-hair);
+}
+
+.hairline-l {
+  border-left: 1px solid var(--gp-border-hair);
+}
+
+/* Subtle beacon pulse for critical stations only */
+@keyframes beacon-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  70% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+
+.critical-pulse {
+  animation: beacon-ring 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes live-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+}
+
+.live-dot {
+  animation: live-dot 2.2s ease-in-out infinite;
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-line {
+  background: linear-gradient(90deg, var(--gp-skel-a) 25%, var(--gp-skel-b) 50%, var(--gp-skel-a) 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .critical-pulse,
+  .live-dot,
+  .skeleton-line {
+    animation: none;
+  }
+}
+
+/* Refined thin scrollbars for dense telemetry tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gp-thumb);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gp-thumb-hover);
+}
