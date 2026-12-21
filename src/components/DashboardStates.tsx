@@ -37,6 +37,7 @@ export const DashboardLoadingState: React.FC = () => {
         </div>
       </div>
       
+      
       {/* Band 2 skeleton */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
         {[1, 2, 3, 4].map((i) => (
