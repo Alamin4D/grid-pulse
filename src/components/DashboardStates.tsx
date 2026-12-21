@@ -36,6 +36,7 @@ export const DashboardLoadingState: React.FC = () => {
           <div className="h-4 w-56 rounded-lg skeleton-line" />
         </div>
       </div>
+      
 
       {/* Band 2 skeleton */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
