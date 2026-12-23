@@ -11,6 +11,7 @@ interface AnomalyAuditDrawerProps {
   onJumpToStation: (stationId: string) => void;
 }
 
+
 const CATEGORY_LABELS: Record<AnomalyCategory, string> = {
   stale_heartbeat_mismatch: "Stale Heartbeat",
   power_duration_outlier: "Physics Outlier",
