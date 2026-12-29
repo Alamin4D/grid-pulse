@@ -324,6 +324,7 @@ export const DhakaGridMap: React.FC<DhakaGridMapProps> = ({
           </div>
         )}
       </div>
+      
 
       {/* Quick Zone Filter Pills */}
       <div className="px-4 py-2.5 hairline-t sub-band flex items-center gap-1.5 overflow-x-auto">
