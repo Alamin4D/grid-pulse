@@ -287,6 +287,7 @@ export const DhakaGridMap: React.FC<DhakaGridMapProps> = ({
             <path d="M-0.9,2.5 L0,1.1 L0.9,2.5" fill="none" stroke="var(--gp-ink-muted)" strokeWidth="0.45" />
           </g>
         </svg>
+        
 
         {/* Glass Hover Inspector */}
         {activeHover && (
