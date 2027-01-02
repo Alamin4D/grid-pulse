@@ -288,8 +288,7 @@ export const DhakaGridMap: React.FC<DhakaGridMapProps> = ({
           </g>
         </svg>
         
-
-        {/* Glass Hover Inspector */}
+{/* Glass Hover Inspector */}
         {activeHover && (
           <div className="pointer-events-none absolute left-3 bottom-3 right-3 sm:right-auto sm:min-w-[240px] bg-surface-elevated backdrop-blur-md border border-border-strong rounded-xl px-3.5 py-2.5 shadow-lg">
             <div className="flex items-center justify-between gap-2">
